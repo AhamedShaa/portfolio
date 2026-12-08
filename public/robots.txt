@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alavudeen-ahamed.netlify.app/sitemap.xml

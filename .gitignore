@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+media-originals
+tsconfig.tsbuildinfo
+.claude/
+# Source copy of the CV (the published one is in public/)
+Alavudeen Ahamed CV.pdf
